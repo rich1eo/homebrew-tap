@@ -2,28 +2,28 @@
 class Subs < Formula
   desc "Save subtitles from OpenSubtitles.com next to your videos, ready for a TV player"
   homepage "https://github.com/rich1eo/subs"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/rich1eo/subs/releases/download/v0.2.0/subs-0.2.0-darwin-arm64.tar.gz"
-      sha256 "66042698f4a747f81d9219633eb8cd7d1bbdd7e553d44cce864032fd7f655d0a"
+      url "https://github.com/rich1eo/subs/releases/download/v0.2.1/subs-0.2.1-darwin-arm64.tar.gz"
+      sha256 "f7125fc74958d31861425f321db31200abe67afb317c0b9dd5bc05d75be50241"
     end
     on_intel do
-      url "https://github.com/rich1eo/subs/releases/download/v0.2.0/subs-0.2.0-darwin-x64.tar.gz"
-      sha256 "a28cab083baee48a0a2b3b52e577d775c4542b4be108e9eb215aa3132f61f4f8"
+      url "https://github.com/rich1eo/subs/releases/download/v0.2.1/subs-0.2.1-darwin-x64.tar.gz"
+      sha256 "7d7a495cca593fd1a890b5163268568c511503b2cc23c1118f183c89e0b90ded"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rich1eo/subs/releases/download/v0.2.0/subs-0.2.0-linux-arm64.tar.gz"
-      sha256 "78868bc0c11314161671d4915289af8dfe1174845db52207ad17c8897c171355"
+      url "https://github.com/rich1eo/subs/releases/download/v0.2.1/subs-0.2.1-linux-arm64.tar.gz"
+      sha256 "196792f03cf78474a7bcebf90e3f01478ba4179acc8b0afff55aeeabec107998"
     end
     on_intel do
-      url "https://github.com/rich1eo/subs/releases/download/v0.2.0/subs-0.2.0-linux-x64.tar.gz"
-      sha256 "1cde1d5a78ba5e0b0de61c889809b234062a45867f2f68f8ebb24f171a067b0f"
+      url "https://github.com/rich1eo/subs/releases/download/v0.2.1/subs-0.2.1-linux-x64.tar.gz"
+      sha256 "c63ca59a3a37a453a5de77165b848b4f21187f34044a63021329d3e525ef9b9e"
     end
   end
 
